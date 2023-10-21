@@ -4,7 +4,7 @@ Follow these steps to clone, build, and run the project:
 
 ```bash
 git clone https://github.com/MentorMate/create-vue.git
-cd vite-cli-bootstrap
+cd create-vue
 ```
 
 ### 2. Install Dependencies
