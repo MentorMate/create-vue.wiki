@@ -9,7 +9,7 @@ cd create-vue
 
 ### 2. Install Dependencies
 
-Make sure you have <a href="https://pnpm.io/">pnpm</a> installed, as we'll be using it for package management.
+Make sure you have <a href="https://nodejs.org/en">npm</a> installed, as we'll be using it for package management.
 
 ```bash
 npm install
